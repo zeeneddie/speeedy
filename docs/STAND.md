@@ -1,6 +1,6 @@
 # Stand van speeedy (fork zeeneddie/speeedy)
 
-Bijgewerkt 2026-11-18. Startpunt voor wie verder bouwt: wat er is, wat er gepland staat, hoe je test, en de
+Bijgewerkt 2026-11-29 (wachtrij met schattingen en planning; code ongewijzigd sinds 2026-11-18). Startpunt voor wie verder bouwt: wat er is, wat er gepland staat, hoe je test, en de
 valkuilen. De plannen zelf staan in `docs/plan-*.md`.
 
 ## Wat er gebouwd is
@@ -32,16 +32,32 @@ valkuilen. De plannen zelf staan in `docs/plan-*.md`.
 
 ## Wachtrij (plannen)
 
-| # | Plan | Bestand | Open punten |
-|---|---|---|---|
-| 1 | Marks: `M` = markeren (nooit weghalen), `U` = mark van de huidige zin weghalen — nu wist een tweede `M` in dezelfde zin de mark | `plan-origineel-tabblad.md` §Fase 2 | geen (besluit Eddie 18-11) |
-| 2 | Origineel fase 3: gesplitst scherm, meelezen in het origineel tijdens het lezen (pdf) | `plan-origineel-tabblad.md` | geen |
-| 3 | Voortgang en inhoud, fase 2–5 (inhoudsopgave links + totaal bovenaan, waar ben ik, context bij pauze, kaders) | `plan-voortgang-en-inhoud.md` | geen |
-| 4 | Origineel fase 4–5 (origineel voor docx/EPUB/Markdown, pdf met marks downloaden) | `plan-origineel-tabblad.md` | geen |
-| 5 | Afbeeldingen en tabellen (`[foto]`/`[tabel]`, pauze + tonen, toontijd) | `plan-afbeeldingen-en-tabellen.md` | geen |
-| 6 | Webpagina's (extensie Chrome+Edge = jetzt-opvolger, url via ophaaldienst, momentopname) | `plan-webpaginas.md` | geen |
-| 7 | Samenvatting (Opus via Max 20 / `claude -p`, eigen gecontroleerde bronverwijzingen) en beoordeling (duim + 1–10, per document en hoofdstuk) | `plan-samenvatting-en-beoordeling.md` | anonimiseren ja/nee |
-| — | Infra: speeedy in Docker op de **P620** (Dockerfile, compose, poort, Traefik + certificaat) — voorwaarde voor url-ophalen en samenvatting | — | nog niet ingepland |
+| # | Plan | Bestand | Schatting (werkdagen) | Open punten |
+|---|---|---|---|---|
+| 1 | Marks: `M` = markeren (nooit weghalen), `U` = mark van de huidige zin weghalen — nu wist een tweede `M` in dezelfde zin de mark | `plan-origineel-tabblad.md` §Fase 2 | ‹niet geschat› | geen (besluit Eddie 18-11) |
+| 2 | Origineel fase 3: gesplitst scherm, meelezen in het origineel tijdens het lezen (pdf) | `plan-origineel-tabblad.md` | 1–1,5 | geen |
+| 3 | Voortgang en inhoud, fase 2–5 (inhoudsopgave links + totaal bovenaan, waar ben ik, context bij pauze, kaders) | `plan-voortgang-en-inhoud.md` | 6–6,5 | geen |
+| 4 | Origineel fase 4–5 (origineel voor docx/EPUB/Markdown, pdf met marks downloaden) | `plan-origineel-tabblad.md` | 1–1,5 | geen |
+| 5 | Afbeeldingen en tabellen (`[foto]`/`[tabel]`, pauze + tonen, toontijd) | `plan-afbeeldingen-en-tabellen.md` | ‹niet geschat› | geen |
+| 6 | Webpagina's (extensie Chrome+Edge = jetzt-opvolger, url via ophaaldienst, momentopname) | `plan-webpaginas.md` | 5–6 + uitrol | geen |
+| 7 | Samenvatting (Opus via Max 20 / `claude -p`, eigen gecontroleerde bronverwijzingen) en beoordeling (duim + 1–10, per document en hoofdstuk) | `plan-samenvatting-en-beoordeling.md` | 5–6 | anonimiseren ja/nee |
+| — | Infra: speeedy in Docker op de **P620** (Dockerfile, compose, poort, Traefik + certificaat) — voorwaarde voor url-ophalen (6 fase 2) en samenvatting (7 fase 1) | — | ‹niet geschat› | nog niet ingepland |
+
+**Planning (opgesteld 2026-11-29).** De schattingen komen uit de `plan-*.md`; geschat totaal 18–21,5 werkdagen,
+zonder 1, 5 en de infra. Bij een start op ma 2026-11-30 (aanname), achter elkaar, bovengrens, Kerst vrij:
+
+```
+ 2 split   → di 01-12      3 voortgang → wo 09-12      4 origineel 4-5 → vr 11-12
+ 6 web     → ma 21-12      7 samenvatting → wo 30-12   (ondergrens: wo 23-12)
+```
+
+Ter vergelijking: PR #1–#5 waren samen ±9–11 plan-dagen en waren op 2026-11-18 in 8¼ uur gemerged
+(09:51 → 18:06). Dat is één meting; 6 en 7 (extensie, ophaaldienst, samenvattingsdienst, uitrol op de P620)
+zijn zwaarder en hangen aan de infra, dus reken die niet in dat tempo.
+
+**Upstream (`sami-29/speeedy`), stand 2026-11-29:** geen nieuwe commits sinds onze fork-stand. Open daar en
+mogelijk relevant: #23 woorden plakken aan elkaar op hoge snelheid (fix-PR #30 open), #21 kan niet meer bestanden
+uploaden, #4 sneltoetsen, #3 installers. Nog niet nagegaan of #23/#21 ook in onze fork optreden.
 
 `plan-leesinformatie.md` is vervangen door `plan-voortgang-en-inhoud.md` (blijft staan als achtergrond).
 
